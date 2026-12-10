@@ -1,0 +1,38 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 600 600" fill="none">
+  <defs>
+    <radialGradient id="bg4" cx="50%" cy="42%" r="65%">
+      <stop offset="0%" stop-color="#F7F0E6"/>
+      <stop offset="100%" stop-color="#E6D8C8"/>
+    </radialGradient>
+    <linearGradient id="crust" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#D7944C"/>
+      <stop offset="55%" stop-color="#AD672A"/>
+      <stop offset="100%" stop-color="#764117"/>
+    </linearGradient>
+    <filter id="sh4" x="-15%" y="-15%" width="130%" height="140%">
+      <feDropShadow dx="0" dy="18" stdDeviation="15" flood-color="#2A1C16" flood-opacity="0.18"/>
+    </filter>
+  </defs>
+  <rect width="600" height="600" fill="url(#bg4)"/>
+  <!-- Wooden Baker's Board -->
+  <g filter="url(#sh4)">
+    <rect x="85" y="340" width="430" height="120" rx="28" fill="#C49A72"/>
+    <rect x="95" y="348" width="410" height="104" rx="22" fill="#D2AA82"/>
+  </g>
+  <!-- Country Sourdough Boule -->
+  <g filter="url(#sh4)">
+    <path d="M125 368 C125 225 475 225 475 368 C475 398 425 408 300 408 C175 408 125 398 125 368 Z" fill="url(#crust)"/>
+    <!-- Artisan Score Ear -->
+    <path d="M195 275 C255 245 350 248 405 288 C360 302 250 302 195 275 Z" fill="#E8B978"/>
+    <path d="M195 275 C255 245 350 248 405 288" stroke="#6E3B16" stroke-width="5" stroke-linecap="round"/>
+    <!-- Light Flour Dusting -->
+    <ellipse cx="295" cy="272" rx="110" ry="26" fill="#FBF8F3" opacity="0.32"/>
+    <ellipse cx="240" cy="322" rx="45" ry="12" fill="#FBF8F3" opacity="0.22"/>
+    <circle cx="345" cy="318" r="3" fill="#FBF8F3" opacity="0.5"/>
+    <circle cx="362" cy="325" r="2" fill="#FBF8F3" opacity="0.5"/>
+    <circle cx="265" cy="338" r="2.5" fill="#FBF8F3" opacity="0.45"/>
+  </g>
+  <!-- Flour dusted on board -->
+  <ellipse cx="165" cy="415" rx="34" ry="8" fill="#FAF6F0" opacity="0.55"/>
+  <ellipse cx="430" cy="412" rx="28" ry="7" fill="#FAF6F0" opacity="0.45"/>
+</svg>

@@ -1,0 +1,46 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 600 600" fill="none">
+  <defs>
+    <radialGradient id="bg2" cx="50%" cy="40%" r="65%">
+      <stop offset="0%" stop-color="#F7F0E6"/>
+      <stop offset="100%" stop-color="#E7DACB"/>
+    </radialGradient>
+    <linearGradient id="brioche" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#E2A45B"/>
+      <stop offset="55%" stop-color="#C77E39"/>
+      <stop offset="100%" stop-color="#9A5821"/>
+    </linearGradient>
+    <filter id="sh2" x="-15%" y="-15%" width="130%" height="140%">
+      <feDropShadow dx="0" dy="16" stdDeviation="14" flood-color="#2A1C16" flood-opacity="0.16"/>
+    </filter>
+  </defs>
+  <rect width="600" height="600" fill="url(#bg2)"/>
+  <g filter="url(#sh2)">
+    <ellipse cx="300" cy="390" rx="205" ry="72" fill="#FAF6F0" stroke="#D5C8B9" stroke-width="3"/>
+    <ellipse cx="300" cy="385" rx="182" ry="58" fill="#F1E9DF"/>
+  </g>
+  <!-- Back Roll Left -->
+  <g transform="translate(160, 215)">
+    <ellipse cx="75" cy="95" rx="78" ry="52" fill="url(#brioche)"/>
+    <path d="M25 85 C30 55 120 55 125 85 C120 112 35 112 35 88 C35 70 105 68 105 88 C105 100 55 102 55 88" stroke="#6E3A16" stroke-width="6" stroke-linecap="round" fill="none"/>
+    <path d="M40 62 Q75 95 112 65" stroke="#FDFBF7" stroke-width="11" stroke-linecap="round" opacity="0.9"/>
+    <path d="M52 54 Q85 115 95 108" stroke="#FDFBF7" stroke-width="8" stroke-linecap="round" opacity="0.88"/>
+  </g>
+  <!-- Back Roll Right -->
+  <g transform="translate(290, 215)">
+    <ellipse cx="75" cy="95" rx="78" ry="52" fill="url(#brioche)"/>
+    <path d="M25 85 C30 55 120 55 125 85 C120 112 35 112 35 88 C35 70 105 68 105 88 C105 100 55 102 55 88" stroke="#6E3A16" stroke-width="6" stroke-linecap="round" fill="none"/>
+    <path d="M35 66 Q72 104 115 68" stroke="#FDFBF7" stroke-width="10" stroke-linecap="round" opacity="0.9"/>
+  </g>
+  <!-- Front Center Roll -->
+  <g transform="translate(215, 280)" filter="url(#sh2)">
+    <ellipse cx="85" cy="95" rx="88" ry="58" fill="url(#brioche)"/>
+    <path d="M22 86 C28 48 142 48 148 86 C142 122 36 122 36 90 C36 66 124 64 124 90 C124 108 58 110 58 90 C58 78 102 78 100 90" stroke="#683513" stroke-width="7" stroke-linecap="round" fill="none"/>
+    <!-- Vanilla Bean Glaze Drizzle -->
+    <path d="M32 68 Q62 118 98 62 Q122 106 142 74" stroke="#FFFDF9" stroke-width="13" stroke-linecap="round" fill="none" opacity="0.92"/>
+    <path d="M48 58 Q88 128 122 68" stroke="#FFFDF9" stroke-width="9" stroke-linecap="round" fill="none" opacity="0.9"/>
+    <!-- Cardamom speckles -->
+    <circle cx="72" cy="76" r="1.8" fill="#4B2C1B"/>
+    <circle cx="98" cy="88" r="1.8" fill="#4B2C1B"/>
+    <circle cx="114" cy="74" r="1.8" fill="#4B2C1B"/>
+  </g>
+</svg>

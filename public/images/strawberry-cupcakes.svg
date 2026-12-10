@@ -1,0 +1,53 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 600 600" fill="none">
+  <defs>
+    <radialGradient id="bg3" cx="50%" cy="40%" r="65%">
+      <stop offset="0%" stop-color="#F7F0E6"/>
+      <stop offset="100%" stop-color="#EAE0D5"/>
+    </radialGradient>
+    <linearGradient id="roseFrost" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#F6B8C1"/>
+      <stop offset="60%" stop-color="#DF7C8B"/>
+      <stop offset="100%" stop-color="#C25969"/>
+    </linearGradient>
+    <linearGradient id="creamFrost" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#FFFDF8"/>
+      <stop offset="100%" stop-color="#EADCCF"/>
+    </linearGradient>
+    <filter id="sh3" x="-15%" y="-15%" width="130%" height="140%">
+      <feDropShadow dx="0" dy="14" stdDeviation="12" flood-color="#2A1C16" flood-opacity="0.15"/>
+    </filter>
+  </defs>
+  <rect width="600" height="600" fill="url(#bg3)"/>
+  <ellipse cx="300" cy="450" rx="205" ry="42" fill="#FAF6F0" stroke="#D8CBC0" stroke-width="2"/>
+  <!-- Left Cupcake -->
+  <g transform="translate(105, 225)" filter="url(#sh3)">
+    <path d="M35 125 L135 125 L120 200 C115 210 55 210 50 200 Z" fill="#E8D8C8" stroke="#CBB9A6" stroke-width="2"/>
+    <path d="M52 125 L60 202 M72 125 L75 205 M98 125 L95 205 M118 125 L110 202" stroke="#D5C4B2" stroke-width="2"/>
+    <path d="M22 125 C22 92 148 92 148 125 C148 140 22 140 22 125 Z" fill="url(#creamFrost)"/>
+    <path d="M38 100 C38 72 132 72 132 100 C132 114 38 114 38 100 Z" fill="url(#creamFrost)"/>
+    <path d="M55 78 C55 52 115 52 115 78 C115 90 55 90 55 78 Z" fill="url(#creamFrost)"/>
+    <circle cx="85" cy="42" r="14" fill="#C94151"/>
+    <circle cx="80" cy="37" r="4" fill="#F08A95" opacity="0.7"/>
+  </g>
+  <!-- Right Cupcake -->
+  <g transform="translate(325, 225)" filter="url(#sh3)">
+    <path d="M35 125 L135 125 L120 200 C115 210 55 210 50 200 Z" fill="#E8D8C8" stroke="#CBB9A6" stroke-width="2"/>
+    <path d="M52 125 L60 202 M72 125 L75 205 M98 125 L95 205 M118 125 L110 202" stroke="#D5C4B2" stroke-width="2"/>
+    <path d="M22 125 C22 92 148 92 148 125 C148 140 22 140 22 125 Z" fill="url(#roseFrost)"/>
+    <path d="M38 100 C38 72 132 72 132 100 C132 114 38 114 38 100 Z" fill="url(#roseFrost)"/>
+    <path d="M55 78 C55 52 115 52 115 78 C115 90 55 90 55 78 Z" fill="url(#roseFrost)"/>
+    <circle cx="85" cy="42" r="14" fill="#B53244"/>
+  </g>
+  <!-- Center Front Cupcake -->
+  <g transform="translate(208, 250)" filter="url(#sh3)">
+    <path d="M35 125 L149 125 L132 208 C126 218 58 218 52 208 Z" fill="#D59A84" stroke="#BC7E68" stroke-width="2"/>
+    <path d="M55 125 L63 210 M78 125 L80 212 M106 125 L104 212 M129 125 L121 210" stroke="#B67660" stroke-width="2"/>
+    <path d="M20 125 C20 88 164 88 164 125 C164 142 20 142 20 125 Z" fill="url(#roseFrost)"/>
+    <path d="M36 96 C36 66 148 66 148 96 C148 112 36 112 36 96 Z" fill="url(#roseFrost)"/>
+    <path d="M56 72 C56 44 128 44 128 72 C128 86 56 86 56 72 Z" fill="url(#roseFrost)"/>
+    <path d="M84 48 C84 28 108 32 96 52 Z" fill="#F29AA7"/>
+    <!-- Fresh Strawberry Half -->
+    <path d="M74 28 C74 12 110 12 110 28 C110 42 96 52 92 52 C88 52 74 42 74 28 Z" fill="#C93346"/>
+    <path d="M84 14 L92 6 L100 14 L94 18 Z" fill="#527356"/>
+  </g>
+</svg>

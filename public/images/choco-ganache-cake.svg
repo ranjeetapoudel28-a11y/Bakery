@@ -1,0 +1,52 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 600 600" fill="none">
+  <defs>
+    <radialGradient id="bg" cx="50%" cy="40%" r="65%">
+      <stop offset="0%" stop-color="#F7F0E6"/>
+      <stop offset="100%" stop-color="#E8DDD0"/>
+    </radialGradient>
+    <linearGradient id="cakeBody" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#3B231A"/>
+      <stop offset="45%" stop-color="#4D2F24"/>
+      <stop offset="100%" stop-color="#2D1912"/>
+    </linearGradient>
+    <linearGradient id="ganache" x1="0%" y1="0%" x2="0%" y2="100%">
+      <stop offset="0%" stop-color="#5C3628"/>
+      <stop offset="50%" stop-color="#3A2017"/>
+      <stop offset="100%" stop-color="#24120C"/>
+    </linearGradient>
+    <linearGradient id="plate" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#E6DCD0"/>
+      <stop offset="50%" stop-color="#FAF6F0"/>
+      <stop offset="100%" stop-color="#D8CCC0"/>
+    </linearGradient>
+    <filter id="shadow" x="-15%" y="-15%" width="130%" height="140%">
+      <feDropShadow dx="0" dy="18" stdDeviation="16" flood-color="#2A1C16" flood-opacity="0.16"/>
+    </filter>
+  </defs>
+  <rect width="600" height="600" fill="url(#bg)"/>
+  <ellipse cx="300" cy="482" rx="185" ry="30" fill="#2A1C16" opacity="0.1"/>
+  <g filter="url(#shadow)">
+    <path d="M250 435 L350 435 L368 475 C340 486 260 486 232 475 Z" fill="url(#plate)"/>
+    <ellipse cx="300" cy="432" rx="200" ry="38" fill="url(#plate)" stroke="#D4C7B9" stroke-width="2"/>
+    <ellipse cx="300" cy="426" rx="176" ry="30" fill="#F4EDE3"/>
+  </g>
+  <!-- Chocolate Cake Base -->
+  <path d="M165 250 L165 405 C165 432 435 432 435 405 L435 250 Z" fill="url(#cakeBody)"/>
+  <!-- Glossy Ganache Top & Drips -->
+  <ellipse cx="300" cy="250" rx="135" ry="28" fill="#46281D"/>
+  <path d="M165 250 C165 275 182 276 184 316 C185 335 198 334 200 296 C202 274 222 275 225 338 C227 360 242 358 244 300 C246 276 272 278 275 312 C277 332 292 330 294 282 C297 272 325 274 328 345 C330 368 346 364 348 298 C350 274 378 274 380 322 C382 340 396 336 398 288 C400 272 426 268 435 250 C435 232 375 222 300 222 C225 222 165 232 165 250 Z" fill="url(#ganache)"/>
+  <!-- Hazelnuts & Gold Leaf -->
+  <circle cx="255" cy="242" r="14" fill="#9D683C"/>
+  <circle cx="251" cy="238" r="5" fill="#C48F5F" opacity="0.7"/>
+  <circle cx="298" cy="236" r="16" fill="#8B5830"/>
+  <circle cx="293" cy="231" r="6" fill="#B88254" opacity="0.7"/>
+  <circle cx="342" cy="244" r="14" fill="#A56E40"/>
+  <circle cx="337" cy="239" r="5" fill="#CE9868" opacity="0.7"/>
+  <circle cx="278" cy="254" r="13" fill="#7D4C27"/>
+  <circle cx="322" cy="254" r="13" fill="#9A6438"/>
+  <!-- Edible Gold Leaf Accents -->
+  <path d="M286 220 L300 212 L308 225 L292 228 Z" fill="#E8C266"/>
+  <path d="M312 232 L322 227 L324 238 L314 239 Z" fill="#F0D07B"/>
+  <!-- Highlight sheen -->
+  <path d="M200 245 C235 234 268 232 290 234" stroke="#855847" stroke-width="4" stroke-linecap="round" opacity="0.5"/>
+</svg>
